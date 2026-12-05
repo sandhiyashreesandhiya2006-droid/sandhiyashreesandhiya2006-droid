@@ -5,7 +5,7 @@
 <h1 align="center">👋 Hi, I'm Sandhiya Shree</h1>
 
 <h3 align="center">
-🚀 Data Analyst | AI & Data Science Student
+🚀 AI/ML Engineer | Data Analyst | AI & Data Science Student
 </h3>
 
 <p align="center">
