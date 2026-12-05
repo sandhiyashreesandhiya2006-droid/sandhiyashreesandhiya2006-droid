@@ -129,10 +129,12 @@
 
 ---
 
+
+
 # 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sandhiyashreesandhiya2006-droid&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sandhiyashreesandhiya2006-droid&theme=github-compact&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
 </p>
 
 ---
